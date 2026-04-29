@@ -74,6 +74,10 @@ Result → LLM composes reply → Gradio displays it
 ## Screenshots
 
 ![Screenshot 1](https://raw.githubusercontent.com/SWNP99/AI-Personal-Finance-Tracker/main/screenshots/1.png)
+![Screenshot 1](https://raw.githubusercontent.com/SWNP99/AI-Personal-Finance-Tracker/main/screenshots/2.png)
+![Screenshot 1](https://raw.githubusercontent.com/SWNP99/AI-Personal-Finance-Tracker/main/screenshots/3.png)
+![Screenshot 1](https://raw.githubusercontent.com/SWNP99/AI-Personal-Finance-Tracker/main/screenshots/4.png)
+![Screenshot 1](https://raw.githubusercontent.com/SWNP99/AI-Personal-Finance-Tracker/main/screenshots/5.png)
 
 
 
