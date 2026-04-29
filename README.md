@@ -73,7 +73,7 @@ Result → LLM composes reply → Gradio displays it
 
 ## Screenshots
 
-![Screenshot 1]([https://github.com/SWNP99/codeBlog/blob/master/images/a.jpg)](https://github.com/SWNP99/AI-Personal-Finance-Tracker/screenshots/1.jpg))
+![Screenshot 1]([https://github.com/SWNP99/AI-Personal-Finance-Tracker/blob/master/screenshots/1.jpg)]
 
 
 
